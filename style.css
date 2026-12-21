@@ -1,0 +1,50 @@
+body {
+    font-family: Arial;
+    background-color: rgb(253, 216, 92);
+    text-align: center;
+    margin: 0;
+    color:rgb(5, 5, 5);
+}
+
+header {
+    background-color: rgb(255, 241, 113);
+    padding: 15px;
+}
+
+.logo {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+nav a {
+    color: rgb(255, 255, 255);
+    font-size: larger;
+    margin: 80px;
+}
+
+.cart {
+    margin-top: 10px;
+}
+
+.banner {
+    background-color: rgb(0, 0, 0);
+    padding: 20px 50px;
+}
+
+.button {
+    background-color: blanchedalmond;
+    color: rgb(0, 0, 0);
+    padding: 12px 20px;
+    border-radius: 10px;
+    
+}
+
+#products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+
+
