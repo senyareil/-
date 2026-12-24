@@ -3,7 +3,7 @@ body {
     background-color: rgb(253, 216, 92);
     text-align: center;
     margin: 0;
-    color:rgb(5, 5, 5);
+    color: rgb(5, 5, 5);
 }
 
 header {
@@ -17,34 +17,69 @@ header {
 }
 
 nav a {
-    color: rgb(255, 255, 255);
-    font-size: larger;
-    margin: 80px;
+    color: black;
+    font-size: large;
+    margin: 15px;
 }
 
 .cart {
-    margin-top: 10px;
+    margin-top: 15px;
 }
 
-.banner {
-    background-color: rgb(0, 0, 0);
-    padding: 20px 50px;
-}
-
-.button {
-    background-color: blanchedalmond;
-    color: rgb(0, 0, 0);
-    padding: 12px 20px;
-    border-radius: 10px;
-    
+#home {
+    padding: 20px;
 }
 
 #products {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    justify-content: center;
+    padding: 20px;
 }
 
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.product {
+    background-color: white;
+    width: 220px;
+    padding: 10px;
+}
+
+.product img {
+    width: 200px;
+    height: 150px;
+    object-fit: contain;
+}
+
+.button {
+    display: inline-block;
+    background-color: blanchedalmond;
+    color: black;
+    padding: 10px 20px;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+#about {
+    padding: 20px;
+}
+
+footer {
+    background-color: rgb(255, 241, 113);
+    padding: 15px;
+}
+
+.text {
+    font-family: "times new Roman", georgia, serif;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    
+}
+
+.text2 {
+    font-family: 'Courier New', Courier, monospace;
+}
 
 
