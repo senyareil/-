@@ -82,4 +82,34 @@ footer {
     font-family: 'Courier New', Courier, monospace;
 }
 
+.product {
+    transition: 0,3s;
+}
+
+.product:hover {
+    transform: scale(1.05);
+}
+
+.search {
+text-align: center;
+}
+
+.side-image {
+    position: fixed;
+    width: 100px;
+    right: 20px;
+    animation: move 0.5s infinite ease-in-out;
+}
+
+@keyframes move {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
 
